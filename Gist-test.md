@@ -7,7 +7,7 @@
 </head>
 <body>
     <h1>Willkommen auf meiner Gist-Seite!</h1>
-    <p>Dies ist ein einfacher Beispiel-Code für ein öffentliches Gist.</p>
+    <p>Dies ist ein Beispiel für ein Wiki.</p>
     <img src="https://i.postimg.cc/KvqtxvDK/costa-rica-9301364-1280.jpg" alt="Gist Beispielbild" width="400">
 <p>Dies ist ein Bild von einem Vogel welcher ich in einem anderem Auftrag gebraucht hatte.</p>
 </body>
